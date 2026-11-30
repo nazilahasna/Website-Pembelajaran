@@ -1,0 +1,106 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lampiran 7 — Lembar Refleksi</title><style>
+:root{--bg:#f5f3ec;--card:#fff;--ink:#17283a;--mut:#5b6b7b;--line:#e3dfd2;--pri:#0d8a79;--pri2:#096b5e;--acc:#f0a30a;--bad:#d64545;--ok:#2a9a55;--soft:#e4f3f0;--soft2:#fff3d6;--h1:#10304a;--h2:#0d8a79;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;margin:.2em 0 .5em}
+h2{font-size:1.45rem;color:var(--pri2)}h3{font-size:1.1rem}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.hero{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:8px 0 22px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(240,163,10,.55),transparent 70%)}
+.hero h1{font-size:clamp(1.6rem,4.5vw,2.4rem);margin:.5em 0 .2em;position:relative;z-index:1}
+.hero p{margin:0;opacity:.92;max-width:62ch;position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.badge{background:var(--acc);color:#2b1d00;font-weight:700;border-radius:99px;padding:4px 14px;font-size:.85rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;position:relative;z-index:1}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:3px 12px;font-size:.82rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;background:var(--pri);color:#fff;padding:9px 16px;cursor:pointer}
+.btn:hover{background:var(--pri2)}.btn.sec{background:var(--soft);color:var(--pri2)}.btn.ghost{background:rgba(255,255,255,.18);color:#fff}.btn.sm{padding:5px 11px;font-size:.85rem}
+.btn:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tab{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 15px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--pri);color:#fff;border-color:var(--pri)}
+.panel{display:none}.panel.on{display:block;animation:fd .3s}
+@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;color:var(--pri2)}
+.note{background:var(--soft);border-left:5px solid var(--pri);border-radius:10px;padding:10px 14px;margin:10px 0}
+.warn{background:var(--soft2);border-left-color:var(--acc)}
+.scroll{overflow-x:auto}
+table.tbl{border-collapse:collapse;width:100%;font-size:.93rem}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--soft);color:var(--pri2)}
+input,textarea,select{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+label{font-weight:600;font-size:.9rem;display:block;margin:8px 0 3px}
+.opt{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer;background:var(--card)}
+.opt:hover{border-color:var(--pri)}.opt.sel{border-color:var(--pri);background:var(--soft)}
+.opt.ok{border-color:var(--ok);background:rgba(46,160,90,.15)}.opt.no{border-color:var(--bad);background:rgba(214,69,69,.13)}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.78rem;font-weight:700;background:var(--soft);color:var(--pri2)}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));width:0;transition:width .5s}
+.muted{color:var(--mut);font-size:.9rem}
+.foot{text-align:center;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line);margin-top:24px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(80px);background:var(--h1);color:#fff;padding:9px 18px;border-radius:99px;opacity:0;transition:.3s;z-index:20;font-size:.9rem}
+#toast.on{opacity:1;transform:translateX(-50%)}
+@media print{:root{padding:0}body::before,.noprint,#toast{display:none!important}body{background:#fff;color:#000;font-size:11pt}.hero{background:#fff;color:#000;border-bottom:2px solid #0d8a79}.hero::after{display:none}.chip{border-color:#999;color:#000}.card,details{box-shadow:none;break-inside:avoid}.panel{display:block!important}}
+</style><script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2200)}
+function copyText(t){const done=()=>toast('Tersalin ✓');try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}function fb(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}}
+function initTabs(){$$('.tabs').forEach(ts=>{if(ts._i)return;ts._i=1;const bs=$$('.tab',ts);const show=id=>{bs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-selected',on);const p=document.getElementById(b.dataset.t);if(p)p.classList.toggle('on',on)})};bs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));if(bs[0])show(bs[0].dataset.t)})}
+document.addEventListener('DOMContentLoaded',()=>{initTabs();const th=store.get('thm',null);if(th)document.documentElement.dataset.theme=th;const b=$('#thm');if(b)b.onclick=()=>{const c=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const n=c==='dark'?'light':'dark';document.documentElement.dataset.theme=n;store.set('thm',n)}});
+addEventListener('beforeprint',()=>$$('details').forEach(d=>d.open=true));
+</script></head><body>
+<header class="hero"><div class="wrap"><div class="top"><span class="badge">Lampiran 7</span>
+<span class="noprint"><button class="btn ghost sm" id="thm">🌓 Tema</button> <button class="btn ghost sm" onclick="print()">🖨️ Cetak / PDF</button></span></div>
+<h1>Lembar Refleksi</h1><p>Refleksi peserta didik dan refleksi guru.</p><div class="chips"><span class="chip">Fase F · Kelas XI MPLB</span><span class="chip">Manajemen Perkantoran</span><span class="chip">Notulen Rapat</span></div></div></header>
+<main class="wrap"><section class="card"><div class="tabs"><button class="tab" data-t="r1">🙋 Refleksi Peserta Didik</button><button class="tab" data-t="r2">👩‍🏫 Refleksi Guru</button></div>
+
+<div id="r1" class="panel"><h2>Kartu refleksiku</h2>
+<label>1. Perasaanku saat belajar notulen hari ini</label><div id="em" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+<label>2. Seberapa yakin aku sekarang? (1 = belum, 4 = sangat yakin)</label><div class="scroll"><table class="tbl" id="tp"><tr><th>Tujuan</th><th>Pilihanku</th></tr></table></div>
+<label>3. Jejak pembelajaran mendalam (1–5)</label><div id="sd"></div>
+<label>4. Refleksi 3-2-1</label><div class="grid"><div><label for="f3">3 hal baru yang kupelajari</label><textarea id="f3" data-f></textarea></div><div><label for="f2">2 hal yang masih sulit / ingin kutanyakan</label><textarea id="f2" data-f></textarea></div><div><label for="f1">1 hal yang akan kulakukan setelah ini</label><textarea id="f1" data-f></textarea></div></div>
+<label for="fb">5. Notulen seperti apa yang akan kubuat di kehidupan nyata (OSIS, organisasi, magang), dan untuk siapa?</label><textarea id="fb" data-f style="min-height:60px"></textarea>
+<div style="margin-top:12px"><button class="btn" id="mk">✨ Buat ringkasan kartu</button> <button class="btn sec" id="cs">📋 Salin</button></div><div class="note" id="kt" style="display:none;margin-top:12px"></div></div>
+
+<div id="r2" class="panel"><h2>Refleksi guru (penyusun RPP)</h2>
+<label>A. Keterlaksanaan sintaks PBL (centang bila terlaksana sesuai rencana)</label><div id="sy"></div><div class="bar"><i id="sb"></i></div><p class="muted" id="st"></p>
+<label>B. Pertanyaan reflektif</label>
+<label for="g1">1. Bagian pembelajaran mana yang paling berhasil membuat peserta didik berkesadaran, bermakna, dan menggembirakan? Buktinya apa?</label><textarea id="g1" data-f></textarea>
+<label for="g2">2. Kendala yang muncul (waktu, media, dinamika kelompok) dan cara mengatasinya</label><textarea id="g2" data-f></textarea>
+<label for="g3">3. Peserta didik/kelompok yang memerlukan pendampingan lanjutan</label><textarea id="g3" data-f></textarea>
+<label for="g4">4. Perbaikan RPP untuk pertemuan berikutnya</label><textarea id="g4" data-f></textarea>
+<label for="g5">5. Rencana tindak lanjut (pengayaan / remedial)</label><textarea id="g5" data-f></textarea>
+<div style="margin-top:12px"><button class="btn sec" id="rs">↺ Kosongkan semua isian</button></div></div></section>
+
+<script>
+const S=Object.assign({e:-1,t:[],s:[],y:[]},store.get('rf',null)||{});const sv=()=>{const o={e:S.e,t:S.t,s:S.s,y:S.y};$$('[data-f]').forEach(x=>o[x.id]=x.value);Object.assign(S,o);store.set('rf',o)};
+const EM=['😞','😐','🙂','😄','🤩'];$('#em').innerHTML=EM.map((e,i)=>`<button class="tab" style="font-size:1.6rem" data-e="${i}" aria-pressed="false">${e}</button>`).join('');
+const pe=()=>$$('[data-e]').forEach(b=>b.setAttribute('aria-selected',+b.dataset.e===S.e));$$('[data-e]').forEach(b=>b.onclick=()=>{S.e=+b.dataset.e;pe();sv()});pe();
+const TP=["TP 1 · Aku bisa mengidentifikasi unsur notulen dan memilah poin penting","TP 2 · Aku bisa menyusun notulen dengan bahasa baku dan objektif","TP 3 · Aku bisa mengevaluasi notulen dan merumuskan perbaikannya"];
+TP.forEach((t,i)=>$('#tp').insertAdjacentHTML('beforeend',`<tr><td>${t}</td><td>${[1,2,3,4].map(n=>`<label style="display:inline-flex;gap:3px;margin-right:8px"><input type="radio" name="t${i}" value="${n}" style="width:auto" ${S.t[i]==n?'checked':''}>${n}</label>`).join('')}</td></tr>`));
+$$('#tp input').forEach(r=>r.onchange=()=>{S.t[+r.name.slice(1)]=+r.value;sv()});
+const SD=["🧘 Mindful: aku fokus dan sadar tujuan belajar","🎯 Meaningful: materinya terasa berguna untuk dunia kerja","🎉 Joyful: aku merasa senang dan terlibat"];
+$('#sd').innerHTML=SD.map((t,i)=>`<div style="margin:6px 0">${t}: <b id="v${i}">${S.s[i]||3}</b><input type="range" min="1" max="5" value="${S.s[i]||3}" data-s="${i}" style="padding:0"></div>`).join('');
+$$('[data-s]').forEach(r=>r.oninput=()=>{S.s[+r.dataset.s]=+r.value;$('#v'+r.dataset.s).textContent=r.value;sv()});
+$$('[data-f]').forEach(x=>{if(S[x.id])x.value=S[x.id];x.oninput=sv});
+let out='';$('#mk').onclick=()=>{const g=i=>S.s[i]||3;out=`KARTU REFLEKSI\nPerasaan: ${S.e>=0?EM[S.e]:'-'}\nKeyakinan TP1/TP2/TP3: ${[0,1,2].map(i=>S.t[i]||'-').join(' / ')}\nMindful ${g(0)}/5 · Meaningful ${g(1)}/5 · Joyful ${g(2)}/5\n3 hal baru: ${$('#f3').value}\n2 hal sulit: ${$('#f2').value}\n1 aksi: ${$('#f1').value}\nNotulen yang akan kubuat: ${$('#fb').value}`;$('#kt').style.display='block';$('#kt').innerHTML=out.replace(/\n/g,'<br>')+'<br><br><b>Terima kasih sudah jujur berefleksi! 🌟</b>'};
+$('#cs').onclick=()=>{if(!out)$('#mk').click();copyText(out)};
+const SY=["Sintaks 1 · Orientasi masalah (kasus ditayangkan, pertanyaan pemantik)","Sintaks 2 · Pengorganisasian kelompok dan peran","Sintaks 3 · Penyelidikan (simulasi rapat dan draf notulen)","Sintaks 4 · Pengembangan dan penyajian hasil (gallery walk)","Sintaks 5 · Analisis dan evaluasi proses (bandingkan dengan acuan)"];
+$('#sy').innerHTML=SY.map((t,i)=>`<label class="opt" style="font-weight:400"><input type="checkbox" data-y="${i}" style="width:auto" ${S.y[i]?'checked':''}> ${t}</label>`).join('');
+const pb=()=>{const n=S.y.filter(Boolean).length;$('#sb').style.width=n/5*100+'%';$('#st').textContent=`Keterlaksanaan sintaks: ${n} dari 5 (${n*20}%)`};
+$$('[data-y]').forEach(c=>c.onchange=()=>{S.y[+c.dataset.y]=c.checked;pb();sv()});pb();
+$('#rs').onclick=()=>{if(confirm('Hapus semua isian refleksi di perangkat ini?')){store.set('rf',null);location.reload()}};
+</script>
+</main>
+<footer class="wrap foot">RPP Pembelajaran Mendalam · SMK Negeri 1 Yogyakarta · Disusun oleh Nazila Hasna (NIM 24080330006)</footer>
+<div id="toast" role="status"></div></body></html>

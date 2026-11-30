@@ -1,0 +1,118 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lampiran 6 — Instrumen Asesmen Akhir</title><style>
+:root{--bg:#f5f3ec;--card:#fff;--ink:#17283a;--mut:#5b6b7b;--line:#e3dfd2;--pri:#0d8a79;--pri2:#096b5e;--acc:#f0a30a;--bad:#d64545;--ok:#2a9a55;--soft:#e4f3f0;--soft2:#fff3d6;--h1:#10304a;--h2:#0d8a79;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;margin:.2em 0 .5em}
+h2{font-size:1.45rem;color:var(--pri2)}h3{font-size:1.1rem}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.hero{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:8px 0 22px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(240,163,10,.55),transparent 70%)}
+.hero h1{font-size:clamp(1.6rem,4.5vw,2.4rem);margin:.5em 0 .2em;position:relative;z-index:1}
+.hero p{margin:0;opacity:.92;max-width:62ch;position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.badge{background:var(--acc);color:#2b1d00;font-weight:700;border-radius:99px;padding:4px 14px;font-size:.85rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;position:relative;z-index:1}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:3px 12px;font-size:.82rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;background:var(--pri);color:#fff;padding:9px 16px;cursor:pointer}
+.btn:hover{background:var(--pri2)}.btn.sec{background:var(--soft);color:var(--pri2)}.btn.ghost{background:rgba(255,255,255,.18);color:#fff}.btn.sm{padding:5px 11px;font-size:.85rem}
+.btn:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tab{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 15px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--pri);color:#fff;border-color:var(--pri)}
+.panel{display:none}.panel.on{display:block;animation:fd .3s}
+@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;color:var(--pri2)}
+.note{background:var(--soft);border-left:5px solid var(--pri);border-radius:10px;padding:10px 14px;margin:10px 0}
+.warn{background:var(--soft2);border-left-color:var(--acc)}
+.scroll{overflow-x:auto}
+table.tbl{border-collapse:collapse;width:100%;font-size:.93rem}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--soft);color:var(--pri2)}
+input,textarea,select{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+label{font-weight:600;font-size:.9rem;display:block;margin:8px 0 3px}
+.opt{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer;background:var(--card)}
+.opt:hover{border-color:var(--pri)}.opt.sel{border-color:var(--pri);background:var(--soft)}
+.opt.ok{border-color:var(--ok);background:rgba(46,160,90,.15)}.opt.no{border-color:var(--bad);background:rgba(214,69,69,.13)}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.78rem;font-weight:700;background:var(--soft);color:var(--pri2)}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));width:0;transition:width .5s}
+.muted{color:var(--mut);font-size:.9rem}
+.foot{text-align:center;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line);margin-top:24px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(80px);background:var(--h1);color:#fff;padding:9px 18px;border-radius:99px;opacity:0;transition:.3s;z-index:20;font-size:.9rem}
+#toast.on{opacity:1;transform:translateX(-50%)}
+@media print{:root{padding:0}body::before,.noprint,#toast{display:none!important}body{background:#fff;color:#000;font-size:11pt}.hero{background:#fff;color:#000;border-bottom:2px solid #0d8a79}.hero::after{display:none}.chip{border-color:#999;color:#000}.card,details{box-shadow:none;break-inside:avoid}.panel{display:block!important}}
+</style><script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2200)}
+function copyText(t){const done=()=>toast('Tersalin ✓');try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}function fb(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}}
+function initTabs(){$$('.tabs').forEach(ts=>{if(ts._i)return;ts._i=1;const bs=$$('.tab',ts);const show=id=>{bs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-selected',on);const p=document.getElementById(b.dataset.t);if(p)p.classList.toggle('on',on)})};bs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));if(bs[0])show(bs[0].dataset.t)})}
+document.addEventListener('DOMContentLoaded',()=>{initTabs();const th=store.get('thm',null);if(th)document.documentElement.dataset.theme=th;const b=$('#thm');if(b)b.onclick=()=>{const c=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const n=c==='dark'?'light':'dark';document.documentElement.dataset.theme=n;store.set('thm',n)}});
+addEventListener('beforeprint',()=>$$('details').forEach(d=>d.open=true));
+</script></head><body>
+<header class="hero"><div class="wrap"><div class="top"><span class="badge">Lampiran 6</span>
+<span class="noprint"><button class="btn ghost sm" id="thm">🌓 Tema</button> <button class="btn ghost sm" onclick="print()">🖨️ Cetak / PDF</button></span></div>
+<h1>Instrumen Asesmen Akhir</h1><p>Kisi-kisi, soal, kunci jawaban, pedoman penskoran, dan rubrik.</p><div class="chips"><span class="chip">Fase F · Kelas XI MPLB</span><span class="chip">Manajemen Perkantoran</span><span class="chip">Notulen Rapat</span></div></div></header>
+<main class="wrap"><section class="card"><h2>🎯 Tujuan Pembelajaran yang diukur</h2><div class="scroll"><table class="tbl"><tr><th>Kode</th><th>Tujuan Pembelajaran</th></tr>
+<tr><td>TP 1</td><td>Mengidentifikasi unsur notulen dan membedakan poin penting dari obrolan di luar agenda.</td></tr>
+<tr><td>TP 2</td><td>Menyusun notulen rapat dengan sistematika benar dan bahasa baku, efektif, serta objektif.</td></tr>
+<tr><td>TP 3</td><td>Mengevaluasi notulen (milik sendiri atau kelompok lain) dan merumuskan perbaikannya.</td></tr></table></div>
+<h2>🗺️ Kisi-kisi</h2><div class="scroll"><table class="tbl"><tr><th>No</th><th>Tujuan Pembelajaran</th><th>Indikator</th><th>Level Kognitif</th><th>Bentuk</th><th>No. Butir</th></tr>
+<tr><td>1</td><td>TP 1</td><td>Menjelaskan fungsi bagian tindak lanjut notulen</td><td>C2</td><td>Pilihan ganda</td><td>1</td></tr>
+<tr><td>2</td><td>TP 1</td><td>Memilah pernyataan peserta yang perlu dicatat</td><td>C4</td><td>Pilihan ganda</td><td>2</td></tr>
+<tr><td>3</td><td>TP 2</td><td>Memilih kalimat keputusan yang baku dan akurat</td><td>C3</td><td>Pilihan ganda</td><td>3</td></tr>
+<tr><td>4</td><td>TP 2</td><td>Memperbaiki tiga kalimat menjadi kalimat notulen</td><td>C3</td><td>Uraian</td><td>4</td></tr>
+<tr><td>5</td><td>TP 3</td><td>Menemukan tiga kekurangan notulen dan memperbaikinya</td><td>C5</td><td>Uraian</td><td>5</td></tr>
+<tr><td>6</td><td>TP 2</td><td>Menyusun notulen dari cuplikan rapat</td><td>C3</td><td>Kinerja (tindak lanjut)</td><td>6</td></tr></table></div>
+<div class="note"><b>Waktu:</b> butir 1–5 ±7 menit di kelas (skor 60). Butir 6 dikerjakan sebagai tugas tindak lanjut (skor 40, dinilai dengan rubrik Lampiran 5).</div>
+<label class="opt" style="max-width:300px"><input type="checkbox" id="gm" style="width:auto"> 👩‍🏫 Mode Guru (tampilkan kunci &amp; penskoran)</label></section>
+
+<section class="card"><h2>📝 Soal</h2><div id="pg"></div>
+<h3>4. <span class="pill">Uraian · TP 2 · C3</span> Ubahlah tiap kalimat menjadi kalimat notulen yang baku dan lengkap.</h3>
+<ol><li>“Pak Dimas bilang brosurnya udah mau jadi.”</li><li>“Anggaran disetujui, kira-kira 12 jutaan.”</li><li>“Rapat ditutup sama Bu Ratna.” (pukul 10.05 WIB)</li></ol><textarea id="u4" placeholder="Tulis jawaban 1), 2), dan 3)"></textarea>
+<h3>5. <span class="pill">Uraian · TP 3 · C5</span> Evaluasilah cuplikan notulen berikut.</h3>
+<div class="note warn"><i>“Rapat berjalan seru banget. Bu Ratna kesal karena Pak Dimas telat. Anggaran sekitar 12 juta kayaknya disetujui. Tugas dibagi ke tim.”</i></div>
+<p>Temukan <b>tiga</b> kesalahan, jelaskan alasannya, lalu tulis perbaikannya.</p><textarea id="u5"></textarea>
+<button class="btn" id="cek">✅ Periksa jawaban &amp; hitung skor</button><div id="hs" style="margin-top:12px"></div>
+<h3>6. <span class="pill">Kinerja · TP 2 · C3</span> Tugas tindak lanjut</h3>
+<div class="note"><b>Cuplikan rapat tim inventaris:</b> Bu Maya (ketua) membuka rapat Selasa, 2 Maret 2027, pukul 10.00 di Ruang Anggrek. Pak Anto melaporkan 5 laptop baru dan mengusulkan 3 unit untuk Pemasaran, 2 unit untuk Keuangan. Bu Maya menyetujui dan meminta Pak Anto membagikannya paling lambat Jumat, 5 Maret 2027. Bu Tini mengurus label inventaris, selesai Kamis, 4 Maret 2027. Rapat ditutup pukul 10.20.</div><p>Susun notulennya lengkap (10 unsur) dan kumpulkan pada pertemuan berikutnya.</p></section>
+
+<section class="card" id="kg" style="display:none"><h2>🔑 Kunci jawaban &amp; pedoman penskoran</h2>
+<div class="scroll"><table class="tbl"><tr><th>No</th><th>Kunci / jawaban acuan</th><th>Pedoman skor</th></tr>
+<tr><td>1</td><td>B (memastikan setiap keputusan punya penanggung jawab dan tenggat)</td><td>Benar 10, salah 0</td></tr>
+<tr><td>2</td><td>B (pernyataan 2 dan 4)</td><td>Benar 10, salah 0</td></tr>
+<tr><td>3</td><td>B (Rapat menyetujui anggaran sebesar Rp12.500.000.)</td><td>Benar 10, salah 0</td></tr>
+<tr><td>4</td><td>1) Bapak Dimas Prakoso menyampaikan bahwa brosur hampir selesai dicetak. 2) Anggaran sebesar Rp12.500.000 disetujui. 3) Rapat ditutup oleh Ibu Ratna Dewi pukul 10.05 WIB.</td><td>Tiap kalimat 5: baku (3) + lengkap/akurat (2). Maks 15</td></tr>
+<tr><td>5</td><td>(a) Subjektif/emosi (“seru banget”, “kesal”) → hapus. (b) Tidak baku &amp; tidak pasti (“kayaknya”, “sekitar 12 juta”) → “Anggaran Rp12.500.000 disetujui.” (c) Tugas tanpa PIC &amp; tenggat → tulis tugas, penanggung jawab, tanggal.</td><td>Tiap kesalahan 5: temuan + alasan (3), perbaikan (2). Maks 15</td></tr>
+<tr><td>6</td><td>Notulen acuan: Selasa, 2 Maret 2027, 10.00–10.20 WIB, Ruang Anggrek; keputusan 3 laptop Pemasaran + 2 Keuangan; PIC Anto (5 Mar), Tini (4 Mar)</td><td>Nilai rubrik (0–100) × 0,4. Maks 40</td></tr></table></div>
+<p><b>Nilai akhir</b> = skor butir 1–5 (maks 60) + 0,4 × nilai rubrik butir 6. <b>Ketuntasan ≥ 75.</b></p></section>
+
+<section class="card"><h2>🧮 Kalkulator nilai akhir</h2><div class="grid"><div><label for="n4">Skor butir 4 (0–15)</label><input id="n4" type="number" min="0" max="15"></div><div><label for="n5">Skor butir 5 (0–15)</label><input id="n5" type="number" min="0" max="15"></div><div><label for="n6">Nilai rubrik butir 6 (0–100)</label><input id="n6" type="number" min="0" max="100"></div></div><div class="note" id="nf" style="margin-top:12px">Isi skor untuk melihat nilai akhir.</div></section>
+
+<script>
+const P=[["1. <span class='pill'>PG · TP 1 · C2</span> Fungsi utama bagian <b>tindak lanjut</b> dalam notulen adalah…",["Menghiasi dokumen","Memastikan setiap keputusan punya penanggung jawab dan tenggat","Mencatat kehadiran peserta","Menyimpan nama notulis"],1,"Tindak lanjut mengubah keputusan menjadi tugas yang jelas."],
+["2. <span class='pill'>PG · TP 1 · C4</span> Pernyataan peserta: (1) “Cuaca mendung ya.” (2) “Draf brosur saya serahkan 5 Maret.” (3) “Kantin kemarin tutup.” (4) “Rapat evaluasi Senin, 15 Maret 2027.” Yang perlu dicatat:",["(1) dan (3)","(2) dan (4)","(1) dan (4)","(2) dan (3)"],1,"Hanya pernyataan yang menyangkut tugas dan jadwal rapat yang dicatat."],
+["3. <span class='pill'>PG · TP 2 · C3</span> Kalimat keputusan yang paling tepat:",["Anggaran kira-kira 12 jutaan disetujui.","Rapat menyetujui anggaran sebesar Rp12.500.000.","Anggarannya banyak banget tapi ya sudah.","Katanya anggaran sudah oke."],1,"Baku, objektif, dan angkanya pasti."]];
+$('#pg').innerHTML=P.map((p,i)=>`<h3>${p[0]}</h3>`+p[1].map((o,j)=>`<div class="opt" data-q="${i}" data-j="${j}" tabindex="0">${String.fromCharCode(65+j)}. ${o}</div>`).join('')).join('');
+const A={};$$('#pg .opt').forEach(o=>{const pick=()=>{const q=o.dataset.q;$$(`#pg .opt[data-q="${q}"]`).forEach(x=>x.classList.remove('sel'));o.classList.add('sel');A[q]=+o.dataset.j};o.onclick=pick;o.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}}});
+const hit=(t,re)=>re.test(t.toLowerCase());
+$('#cek').onclick=()=>{let s=0,h='';P.forEach((p,i)=>{const ok=A[i]===p[2];if(ok)s+=10;$$(`#pg .opt[data-q="${i}"]`).forEach(x=>{x.classList.remove('sel');if(+x.dataset.j===p[2])x.classList.add('ok');else if(+x.dataset.j===A[i])x.classList.add('no')});h+=`<li>Butir ${i+1}: ${ok?'✔ benar (+10)':'✖ belum tepat'} — ${p[3]}</li>`});
+const u4=$('#u4').value,u5=$('#u5').value;const k4=[/dimas/.test(u4.toLowerCase())&&/menyampaikan|melaporkan/.test(u4.toLowerCase()),/12\.500\.000/.test(u4),/10\.05|10\.05/.test(u4)].filter(Boolean).length;
+const k5=[/subjektif|opini|emosi|kesal|seru/.test(u5.toLowerCase()),/baku|kayaknya|sekitar|pasti|kira/.test(u5.toLowerCase()),/pic|penanggung|tenggat|siapa|kapan/.test(u5.toLowerCase())].filter(Boolean).length;
+$('#hs').innerHTML=`<div class="note"><b>Skor otomatis butir 1–3: ${s}/30.</b><ul>${h}</ul><p>Pemeriksa kata kunci (bantuan, bukan nilai): butir 4 terdeteksi ${k4}/3 unsur kunci; butir 5 terdeteksi ${k5}/3 kesalahan kunci. Nilai butir 4–5 ditetapkan guru dengan pedoman penskoran.</p></div>`;store.set('s13',s)};
+$('#gm').onchange=e=>$('#kg').style.display=e.target.checked?'block':'none';
+const nf=()=>{const a=+$('#n4').value||0,b=+$('#n5').value||0,c=+$('#n6').value||0,s=store.get('s13',0),t=s+a+b+.4*c;$('#nf').innerHTML=`Butir 1–3: <b>${s}</b> · Butir 4–5: <b>${a+b}</b> · Butir 6: <b>${(.4*c).toFixed(1)}</b><br>Nilai akhir: <b style="font-size:1.4rem">${t.toFixed(1)}</b> — ${t>=75?'✅ Tuntas':'🔁 Perlu remedial/pengayaan'}`};
+['n4','n5','n6'].forEach(i=>$('#'+i).oninput=nf);
+</script>
+</main>
+<footer class="wrap foot">RPP Pembelajaran Mendalam · SMK Negeri 1 Yogyakarta · Disusun oleh Nazila Hasna (NIM 24080330006)</footer>
+<div id="toast" role="status"></div></body></html>

@@ -1,0 +1,124 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lampiran 1 — Bahan Ajar: Notulen Rapat</title><style>
+:root{--bg:#f5f3ec;--card:#fff;--ink:#17283a;--mut:#5b6b7b;--line:#e3dfd2;--pri:#0d8a79;--pri2:#096b5e;--acc:#f0a30a;--bad:#d64545;--ok:#2a9a55;--soft:#e4f3f0;--soft2:#fff3d6;--h1:#10304a;--h2:#0d8a79;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;margin:.2em 0 .5em}
+h2{font-size:1.45rem;color:var(--pri2)}h3{font-size:1.1rem}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.hero{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:8px 0 22px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(240,163,10,.55),transparent 70%)}
+.hero h1{font-size:clamp(1.6rem,4.5vw,2.4rem);margin:.5em 0 .2em;position:relative;z-index:1}
+.hero p{margin:0;opacity:.92;max-width:62ch;position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.badge{background:var(--acc);color:#2b1d00;font-weight:700;border-radius:99px;padding:4px 14px;font-size:.85rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;position:relative;z-index:1}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:3px 12px;font-size:.82rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;background:var(--pri);color:#fff;padding:9px 16px;cursor:pointer}
+.btn:hover{background:var(--pri2)}.btn.sec{background:var(--soft);color:var(--pri2)}.btn.ghost{background:rgba(255,255,255,.18);color:#fff}.btn.sm{padding:5px 11px;font-size:.85rem}
+.btn:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tab{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 15px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--pri);color:#fff;border-color:var(--pri)}
+.panel{display:none}.panel.on{display:block;animation:fd .3s}
+@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;color:var(--pri2)}
+.note{background:var(--soft);border-left:5px solid var(--pri);border-radius:10px;padding:10px 14px;margin:10px 0}
+.warn{background:var(--soft2);border-left-color:var(--acc)}
+.scroll{overflow-x:auto}
+table.tbl{border-collapse:collapse;width:100%;font-size:.93rem}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--soft);color:var(--pri2)}
+input,textarea,select{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+label{font-weight:600;font-size:.9rem;display:block;margin:8px 0 3px}
+.opt{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer;background:var(--card)}
+.opt:hover{border-color:var(--pri)}.opt.sel{border-color:var(--pri);background:var(--soft)}
+.opt.ok{border-color:var(--ok);background:rgba(46,160,90,.15)}.opt.no{border-color:var(--bad);background:rgba(214,69,69,.13)}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.78rem;font-weight:700;background:var(--soft);color:var(--pri2)}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));width:0;transition:width .5s}
+.muted{color:var(--mut);font-size:.9rem}
+.foot{text-align:center;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line);margin-top:24px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(80px);background:var(--h1);color:#fff;padding:9px 18px;border-radius:99px;opacity:0;transition:.3s;z-index:20;font-size:.9rem}
+#toast.on{opacity:1;transform:translateX(-50%)}
+@media print{:root{padding:0}body::before,.noprint,#toast{display:none!important}body{background:#fff;color:#000;font-size:11pt}.hero{background:#fff;color:#000;border-bottom:2px solid #0d8a79}.hero::after{display:none}.chip{border-color:#999;color:#000}.card,details{box-shadow:none;break-inside:avoid}.panel{display:block!important}}
+</style><script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2200)}
+function copyText(t){const done=()=>toast('Tersalin ✓');try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}function fb(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}}
+function initTabs(){$$('.tabs').forEach(ts=>{if(ts._i)return;ts._i=1;const bs=$$('.tab',ts);const show=id=>{bs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-selected',on);const p=document.getElementById(b.dataset.t);if(p)p.classList.toggle('on',on)})};bs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));if(bs[0])show(bs[0].dataset.t)})}
+document.addEventListener('DOMContentLoaded',()=>{initTabs();const th=store.get('thm',null);if(th)document.documentElement.dataset.theme=th;const b=$('#thm');if(b)b.onclick=()=>{const c=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const n=c==='dark'?'light':'dark';document.documentElement.dataset.theme=n;store.set('thm',n)}});
+addEventListener('beforeprint',()=>$$('details').forEach(d=>d.open=true));
+</script></head><body>
+<header class="hero"><div class="wrap"><div class="top"><span class="badge">Lampiran 1</span>
+<span class="noprint"><button class="btn ghost sm" id="thm">🌓 Tema</button> <button class="btn ghost sm" onclick="print()">🖨️ Cetak / PDF</button></span></div>
+<h1>Bahan Ajar: Notulen Rapat</h1><p>Ringkasan materi esensial yang dapat dibaca, diklik, dan dicoba.</p><div class="chips"><span class="chip">Fase F · Kelas XI MPLB</span><span class="chip">Manajemen Perkantoran</span><span class="chip">Notulen Rapat</span></div></div></header>
+<main class="wrap"><section class="card"><h2>1 · Mengapa notulen penting?</h2>
+<p>Bayangkan Anda staf administrasi. Pimpinan baru saja selesai rapat, lalu esoknya bertanya, “Siapa yang mengurus brosur, dan kapan selesai?” Tanpa catatan yang rapi, jawabannya hanya tebakan. Di sinilah <b>notulen</b> bekerja.</p>
+<div class="note"><b>Definisi.</b> Notulen (dalam KBBI: <i>notula</i>) adalah catatan singkat tentang jalannya rapat, hal yang dibicarakan, dan hal yang diputuskan. Orang yang membuatnya disebut <b>notulis</b>.</div>
+<div class="grid">
+<div class="card">📌<h3>Bukti resmi</h3><p class="muted">Dasar hukum internal atas keputusan yang diambil.</p></div>
+<div class="card">⏰<h3>Pengingat tugas</h3><p class="muted">Siapa mengerjakan apa dan kapan tenggatnya.</p></div>
+<div class="card">📣<h3>Sarana informasi</h3><p class="muted">Dibaca pihak yang tidak hadir.</p></div>
+<div class="card">🗂️<h3>Arsip &amp; evaluasi</h3><p class="muted">Bahan rapat berikutnya dan penelusuran arsip.</p></div></div></section>
+
+<section class="card"><h2>2 · Notulen atau bukan? <span class="pill">Klik kartu</span></h2>
+<div class="grid" id="flips"></div></section>
+
+<section class="card"><h2>3 · Anatomi notulen <span class="pill">Klik bagian kertas</span></h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+<div id="paper" style="background:#fffdf6;color:#222;border:1px solid #d8d2bd;border-radius:6px;padding:14px;font:14px/1.55 Georgia,serif;box-shadow:3px 3px 0 #e6dfc8"></div>
+<div class="note" id="exp" style="align-self:start"><b>Petunjuk:</b> klik salah satu bagian pada contoh notulen untuk membaca fungsinya dan kesalahan yang sering terjadi.</div></div></section>
+
+<section class="card"><h2>4 · Langkah kerja notulis</h2>
+<div class="tabs"><button class="tab" data-t="s1">① Sebelum rapat</button><button class="tab" data-t="s2">② Selama rapat</button><button class="tab" data-t="s3">③ Sesudah rapat</button></div>
+<div id="s1" class="panel"><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Pelajari undangan dan agenda; catat tanggal, jam, tempat.</label><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Siapkan templat notulen, daftar hadir, alat tulis atau laptop.</label><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Kenali nama dan jabatan peserta (cek ejaan nama).</label></div>
+<div id="s2" class="panel"><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Catat pokok bahasan dengan pola <b>5W+1H</b> (apa, siapa, kapan, di mana, mengapa, bagaimana).</label><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Tandai <b>keputusan</b>, angka, nama, dan tenggat; minta pengulangan bila ragu.</label><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Abaikan obrolan di luar agenda; jangan menulis pendapat pribadi.</label></div>
+<div id="s3" class="panel"><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Rapikan dalam 24 jam; gunakan bahasa baku dan kalimat efektif.</label><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Verifikasi isi kepada ketua rapat sebelum ditandatangani.</label><label class="opt"><input type="checkbox" class="ck" style="width:auto"> Distribusikan ke peserta dan simpan arsip (fisik atau digital).</label></div>
+<div class="bar"><i id="pg"></i></div><p class="muted" id="pgt">Kemajuan: 0 dari 9 langkah dipahami</p></section>
+
+<section class="card"><h2>5 · Ciri notulen yang baik: <span class="pill">A-R-J-O-T</span></h2>
+<div class="grid"><div><b>A</b>kurat: nama, angka, tanggal benar</div><div><b>R</b>ingkas: inti, bukan transkrip</div><div><b>J</b>elas: mudah dipahami pembaca baru</div><div><b>O</b>bjektif: fakta, tanpa opini notulis</div><div><b>T</b>epat waktu: selesai ≤ 24 jam</div></div>
+<h3 style="margin-top:14px">Dari obrolan menjadi kalimat notulen</h3>
+<div class="scroll"><table class="tbl"><tr><th>Yang terdengar</th><th>Yang ditulis</th><th>Alasan</th></tr>
+<tr><td>“Brosurnya udah mau jadi, Bu.”</td><td>Bapak Dimas Prakoso menyampaikan bahwa brosur hampir selesai dicetak.</td><td>Baku dan ada pelaku</td></tr>
+<tr><td>“Anggarannya kira-kira 12 jutaan.”</td><td>Anggaran sebesar Rp12.500.000 disetujui.</td><td>Angka pasti, bukan perkiraan</td></tr>
+<tr><td>“Pak Yoga ngeluh terus soal macet.”</td><td><i>(tidak dicatat)</i></td><td>Di luar agenda dan subjektif</td></tr></table></div>
+<div class="note warn"><b>Kata kerja andalan:</b> membahas, menyampaikan, menyepakati, memutuskan, menugaskan, menetapkan, menutup.</div></section>
+
+<section class="card"><h2>6 · Cek paham <span class="pill">3 soal kilat</span></h2><div id="mq"></div></section>
+
+<section class="card"><h2>Sumber</h2><p class="muted">Badan Pengembangan dan Pembinaan Bahasa. (n.d.). <i>Notula</i>. KBBI VI Daring. https://kbbi.kemdikbud.go.id · BSKAP. (2025). <i>Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang capaian pembelajaran</i>. Daftar lengkap pada Lampiran 8.</p></section>
+
+<script>
+const F=[["Daftar hadir","Siapa yang datang?","Hanya mencatat kehadiran dan tanda tangan; tidak memuat isi pembahasan."],["Undangan","Sebelum rapat","Dikirim sebelum rapat: memberi tahu waktu, tempat, dan agenda."],["Notulen","Selama rapat","Mencatat pembahasan, keputusan, dan tindak lanjut selama rapat berlangsung."],["Laporan","Setelah kegiatan","Menyajikan hasil pelaksanaan kegiatan, lengkap dengan evaluasi dan bukti."]];
+$('#flips').innerHTML=F.map((f,i)=>`<button class="card" style="text-align:left;cursor:pointer;font:inherit;color:inherit" data-i="${i}"><b>${f[0]}</b><br><span class="muted">${f[1]}</span><div class="a" style="display:none;margin-top:8px;color:var(--pri2)">${f[2]}</div></button>`).join('');
+$$('#flips button').forEach(b=>b.onclick=()=>{const a=$('.a',b);a.style.display=a.style.display==='none'?'block':'none'});
+const P=[["Judul &amp; identitas","<b>NOTULEN RAPAT KOORDINASI</b><br>PT Cahaya Nusantara","Menyebut jenis rapat dan penyelenggara. Kesalahan umum: judul tanpa jenis rapat."],
+["Waktu &amp; tempat","Hari/tanggal: Senin, 1 Maret 2027<br>Waktu: 09.00–10.05 WIB · Tempat: Ruang Rapat Melati","Wajib lengkap agar notulen bisa dilacak. Kesalahan umum: lupa jam selesai."],
+["Peserta","Pimpinan: Ibu Ratna Dewi, S.E. · Notulis: Nadia<br>Hadir: 4 orang · Tidak hadir: Bapak Hendra (dinas luar)","Mencatat siapa yang bertanggung jawab dan siapa yang perlu diberi tahu."],
+["Agenda","Agenda: (1) kesiapan Open House, (2) anggaran, (3) pembagian tugas","Kerangka pembahasan, urutannya sama dengan undangan."],
+["Pembahasan","Pak Dimas melaporkan kebutuhan dana. Bu Sari mengusulkan tiga pos layanan.","Ringkasan inti pendapat, bukan salinan percakapan. Hindari opini notulis."],
+["Keputusan","<b>Keputusan:</b> Open House Kamis, 18 Maret 2027, 09.00–15.00 di lobi; anggaran Rp12.500.000 disetujui.","Bagian terpenting. Tulis pasti: angka, tanggal, tempat."],
+["Tindak lanjut","<b>Tugas:</b> Dimas – brosur (8 Mar) · Sari – undangan (10 Mar) · Yoga – konsumsi (15 Mar)","Setiap tugas wajib punya penanggung jawab (PIC) dan tenggat."],
+["Penutup &amp; tanda tangan","Rapat ditutup pukul 10.05 WIB.<br>Ketua Rapat (Ratna Dewi) · Notulis (Nadia)","Menutup dokumen dan mengesahkannya. Kesalahan umum: tanpa tanda tangan."]];
+$('#paper').innerHTML=P.map((p,i)=>`<div data-i="${i}" tabindex="0" style="padding:5px 7px;border-radius:5px;cursor:pointer;margin:2px 0;border:1px dashed transparent">${p[1]}</div>`).join('');
+$$('#paper>div').forEach(d=>{const go=()=>{$$('#paper>div').forEach(x=>x.style.background='');d.style.background='#ffe9a8';const p=P[d.dataset.i];$('#exp').innerHTML=`<h3>${+d.dataset.i+1}. ${p[0]}</h3><p>${p[2]}</p>`};d.onclick=go;d.onkeydown=e=>{if(e.key==='Enter')go()};d.onmouseenter=()=>d.style.borderColor='#0d8a79';d.onmouseleave=()=>d.style.borderColor='transparent'});
+function pr(){const c=$$('.ck'),n=c.filter(x=>x.checked).length;$('#pg').style.width=n/c.length*100+'%';$('#pgt').textContent=`Kemajuan: ${n} dari ${c.length} langkah dipahami`+(n===c.length?' 🎉':'')}
+$$('.ck').forEach(c=>c.onchange=pr);
+const Q=[["Bagian notulen yang memuat siapa mengerjakan apa dan kapan?",["Agenda","Tindak lanjut","Judul"],1],["Mana kalimat notulen yang tepat?",["Anggarannya kira-kira 12 jutaan.","Anggaran sebesar Rp12.500.000 disetujui.","Anggarannya gede banget, disetujui."],1],["Pak Yoga bercerita tentang macet di luar agenda. Notulis sebaiknya…",["Mencatat semuanya","Tidak mencatatnya","Mencatat sebagai keputusan"],1]];
+$('#mq').innerHTML=Q.map((q,i)=>`<p><b>${i+1}. ${q[0]}</b></p>`+q[1].map((o,j)=>`<div class="opt" data-q="${i}" data-j="${j}">${o}</div>`).join('')).join('');
+$$('#mq .opt').forEach(o=>o.onclick=()=>{const q=+o.dataset.q;$$(`#mq .opt[data-q="${q}"]`).forEach(x=>{x.classList.remove('ok','no');x.onclick=null});o.classList.add(+o.dataset.j===Q[q][2]?'ok':'no');if(+o.dataset.j!==Q[q][2])$(`#mq .opt[data-q="${q}"][data-j="${Q[q][2]}"]`).classList.add('ok');toast(+o.dataset.j===Q[q][2]?'Tepat! ✓':'Belum tepat, lihat jawaban hijau')});
+</script>
+</main>
+<footer class="wrap foot">RPP Pembelajaran Mendalam · SMK Negeri 1 Yogyakarta · Disusun oleh Nazila Hasna (NIM 24080330006)</footer>
+<div id="toast" role="status"></div></body></html>

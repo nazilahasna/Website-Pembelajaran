@@ -1,0 +1,103 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lampiran 4 — Instrumen Asesmen Awal (Diagnostik)</title><style>
+:root{--bg:#f5f3ec;--card:#fff;--ink:#17283a;--mut:#5b6b7b;--line:#e3dfd2;--pri:#0d8a79;--pri2:#096b5e;--acc:#f0a30a;--bad:#d64545;--ok:#2a9a55;--soft:#e4f3f0;--soft2:#fff3d6;--h1:#10304a;--h2:#0d8a79;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;margin:.2em 0 .5em}
+h2{font-size:1.45rem;color:var(--pri2)}h3{font-size:1.1rem}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.hero{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:8px 0 22px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(240,163,10,.55),transparent 70%)}
+.hero h1{font-size:clamp(1.6rem,4.5vw,2.4rem);margin:.5em 0 .2em;position:relative;z-index:1}
+.hero p{margin:0;opacity:.92;max-width:62ch;position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.badge{background:var(--acc);color:#2b1d00;font-weight:700;border-radius:99px;padding:4px 14px;font-size:.85rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;position:relative;z-index:1}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:3px 12px;font-size:.82rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;background:var(--pri);color:#fff;padding:9px 16px;cursor:pointer}
+.btn:hover{background:var(--pri2)}.btn.sec{background:var(--soft);color:var(--pri2)}.btn.ghost{background:rgba(255,255,255,.18);color:#fff}.btn.sm{padding:5px 11px;font-size:.85rem}
+.btn:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tab{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 15px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--pri);color:#fff;border-color:var(--pri)}
+.panel{display:none}.panel.on{display:block;animation:fd .3s}
+@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;color:var(--pri2)}
+.note{background:var(--soft);border-left:5px solid var(--pri);border-radius:10px;padding:10px 14px;margin:10px 0}
+.warn{background:var(--soft2);border-left-color:var(--acc)}
+.scroll{overflow-x:auto}
+table.tbl{border-collapse:collapse;width:100%;font-size:.93rem}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--soft);color:var(--pri2)}
+input,textarea,select{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+label{font-weight:600;font-size:.9rem;display:block;margin:8px 0 3px}
+.opt{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer;background:var(--card)}
+.opt:hover{border-color:var(--pri)}.opt.sel{border-color:var(--pri);background:var(--soft)}
+.opt.ok{border-color:var(--ok);background:rgba(46,160,90,.15)}.opt.no{border-color:var(--bad);background:rgba(214,69,69,.13)}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.78rem;font-weight:700;background:var(--soft);color:var(--pri2)}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));width:0;transition:width .5s}
+.muted{color:var(--mut);font-size:.9rem}
+.foot{text-align:center;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line);margin-top:24px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(80px);background:var(--h1);color:#fff;padding:9px 18px;border-radius:99px;opacity:0;transition:.3s;z-index:20;font-size:.9rem}
+#toast.on{opacity:1;transform:translateX(-50%)}
+@media print{:root{padding:0}body::before,.noprint,#toast{display:none!important}body{background:#fff;color:#000;font-size:11pt}.hero{background:#fff;color:#000;border-bottom:2px solid #0d8a79}.hero::after{display:none}.chip{border-color:#999;color:#000}.card,details{box-shadow:none;break-inside:avoid}.panel{display:block!important}}
+</style><script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2200)}
+function copyText(t){const done=()=>toast('Tersalin ✓');try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}function fb(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}}
+function initTabs(){$$('.tabs').forEach(ts=>{if(ts._i)return;ts._i=1;const bs=$$('.tab',ts);const show=id=>{bs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-selected',on);const p=document.getElementById(b.dataset.t);if(p)p.classList.toggle('on',on)})};bs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));if(bs[0])show(bs[0].dataset.t)})}
+document.addEventListener('DOMContentLoaded',()=>{initTabs();const th=store.get('thm',null);if(th)document.documentElement.dataset.theme=th;const b=$('#thm');if(b)b.onclick=()=>{const c=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const n=c==='dark'?'light':'dark';document.documentElement.dataset.theme=n;store.set('thm',n)}});
+addEventListener('beforeprint',()=>$$('details').forEach(d=>d.open=true));
+</script></head><body>
+<header class="hero"><div class="wrap"><div class="top"><span class="badge">Lampiran 4</span>
+<span class="noprint"><button class="btn ghost sm" id="thm">🌓 Tema</button> <button class="btn ghost sm" onclick="print()">🖨️ Cetak / PDF</button></span></div>
+<h1>Instrumen Asesmen Awal (Diagnostik)</h1><p>Kuis diagnostik singkat beserta tindak lanjutnya.</p><div class="chips"><span class="chip">Fase F · Kelas XI MPLB</span><span class="chip">Manajemen Perkantoran</span><span class="chip">Notulen Rapat</span></div></div></header>
+<main class="wrap"><section class="card"><h2>📋 Panduan singkat</h2>
+<div class="grid"><div class="note"><b>Tujuan</b><br>Memetakan kesiapan peserta didik sebelum belajar notulen (prasyarat TP 1–2).</div><div class="note"><b>Teknik &amp; bentuk</b><br>Kuis diagnostik 4 butir + survei 2 butir (non-skor).</div><div class="note"><b>Waktu</b><br>±3 menit, dikerjakan di gawai atau dijawab lewat <i>show of hands</i>.</div></div></section>
+
+<section class="card"><h2>✏️ Kuis diagnostik</h2><p class="muted">Pilih satu jawaban per soal. Tidak ada nilai rapor; hasilnya hanya untuk menentukan dukungan belajar.</p><div id="qz"></div>
+<button class="btn" id="go">Lihat hasilku</button><div id="res" style="margin-top:14px"></div></section>
+
+<section class="card"><h2>🧭 Tindak lanjut guru</h2><div class="scroll"><table class="tbl"><tr><th>Kategori</th><th>Skor</th><th>Tindak lanjut dalam pembelajaran</th></tr>
+<tr><td>🌱 Perlu pendampingan</td><td>0–1</td><td>Gunakan LKPD bertahap dengan kerangka notulen terisi sebagian; guru mendampingi kelompok; pasangkan dengan teman yang sudah siap.</td></tr>
+<tr><td>🌿 Berkembang</td><td>2–3</td><td>LKPD standar; tekankan pembedaan poin penting dan obrolan di luar agenda.</td></tr>
+<tr><td>🌳 Siap melaju</td><td>4</td><td>Beri peran <i>pemeriksa mutu</i> atau tantangan tambahan: menyusun notulen berbahasa Inggris singkat.</td></tr></table></div>
+<p><b>Dari survei:</b> pengalaman 1–2 → sebar merata ke kelompok; pilihan “rekam suara” → ingatkan etika meminta izin merekam; “belum tahu” → tunjukkan contoh pada Lampiran 3.</p></section>
+
+<section class="card"><h2>📊 Rekap kelas (khusus guru)</h2><p class="muted">Tekan “Catat” setiap peserta didik selesai; data hanya tersimpan di perangkat ini.</p><div id="rk"></div><button class="btn sec sm" id="rr">Atur ulang rekap</button></section>
+
+<script>
+const Q=[["k","1. Notulen adalah…",["Daftar nama peserta rapat","Catatan singkat jalannya rapat, pembahasan, dan keputusan","Surat pemberitahuan rapat"],1],
+["k","2. Mana yang BUKAN bagian notulen?",["Keputusan rapat","Tindak lanjut dan penanggung jawab","Pendapat pribadi notulis tentang peserta"],2],
+["k","3. “Anggaran Rp5.000.000 disetujui” termasuk bagian…",["Agenda","Keputusan","Penutup"],1],
+["k","4. Kalimat yang paling baku untuk notulen:",["Pak Budi bilang printernya rusak.","Bapak Budi menyampaikan bahwa printer rusak.","Pak Budi ngomong printer rusak."],1],
+["s","5. Pengalamanku mencatat rapat atau diskusi:",["Belum pernah","Pernah 1–2 kali","Cukup sering","Biasa jadi notulis"],-1],
+["s","6. Cara mencatat yang paling nyaman bagiku:",["Tulis tangan","Mengetik","Rekam suara","Belum tahu"],-1]];
+const A={};
+$('#qz').innerHTML=Q.map((q,i)=>`<p><b>${q[1]}</b> ${q[0]=='s'?'<span class="pill">survei</span>':''}</p>`+q[2].map((o,j)=>`<div class="opt" data-q="${i}" data-j="${j}" tabindex="0">${o}</div>`).join('')).join('');
+$$('.opt').forEach(o=>{const pick=()=>{const q=o.dataset.q;$$(`.opt[data-q="${q}"]`).forEach(x=>x.classList.remove('sel'));o.classList.add('sel');A[q]=+o.dataset.j};o.onclick=pick;o.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick()}}});
+let last=null;
+$('#go').onclick=()=>{if(Object.keys(A).length<6){toast('Jawab semua soal dulu ya 🙂');return}
+let s=0;Q.forEach((q,i)=>{if(q[0]=='k'&&A[i]===q[3])s++;});
+const k=s>=4?['🌳 Siap melaju','Hebat! Kamu bisa jadi pemeriksa mutu di kelompokmu.','ok']:s>=2?['🌿 Berkembang','Bagus! Beberapa konsep sudah kamu kuasai, sisanya kita pelajari bersama.','ok']:['🌱 Perlu pendampingan','Tidak apa-apa. Kamu akan dibantu dengan kerangka notulen dan teman satu tim.','no'];
+last=s>=4?2:s>=2?1:0;
+const wrong=Q.map((q,i)=>q[0]=='k'&&A[i]!==q[3]?`<li>Soal ${i+1}: jawaban tepat “${q[2][q[3]]}”</li>`:'').join('');
+$('#res').innerHTML=`<div class="note"><h3>${k[0]} · skor ${s}/4</h3><p>${k[1]}</p>${wrong?'<ul>'+wrong+'</ul>':''}<button class="btn sm" id="ct">➕ Catat ke rekap kelas</button></div>`;
+$('#ct').onclick=()=>{const r=store.get('rk',[0,0,0]);r[last]++;store.set('rk',r);rk();toast('Tercatat ✓')}};
+function rk(){const r=store.get('rk',[0,0,0]),t=r.reduce((a,b)=>a+b,0)||1,n=['🌱 Perlu pendampingan','🌿 Berkembang','🌳 Siap melaju'];
+$('#rk').innerHTML=n.map((x,i)=>`<p style="margin:6px 0 2px">${x}: <b>${r[i]}</b> peserta didik</p><div class="bar"><i style="width:${r[i]/t*100}%"></i></div>`).join('')}
+$('#rr').onclick=()=>{store.set('rk',[0,0,0]);rk()};rk();
+</script>
+</main>
+<footer class="wrap foot">RPP Pembelajaran Mendalam · SMK Negeri 1 Yogyakarta · Disusun oleh Nazila Hasna (NIM 24080330006)</footer>
+<div id="toast" role="status"></div></body></html>

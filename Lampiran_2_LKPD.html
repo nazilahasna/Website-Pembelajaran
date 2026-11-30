@@ -1,0 +1,130 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lampiran 2 — LKPD Digital: Misi Notulis</title><style>
+:root{--bg:#f5f3ec;--card:#fff;--ink:#17283a;--mut:#5b6b7b;--line:#e3dfd2;--pri:#0d8a79;--pri2:#096b5e;--acc:#f0a30a;--bad:#d64545;--ok:#2a9a55;--soft:#e4f3f0;--soft2:#fff3d6;--h1:#10304a;--h2:#0d8a79;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e161e;--card:#16212c;--ink:#e7eef5;--mut:#9aacbd;--line:#283644;--pri:#34c3ad;--pri2:#62dac7;--acc:#f6b83a;--bad:#ff7a74;--ok:#5ccf88;--soft:#123430;--soft2:#3a2f12;--h1:#0a2133;--h2:#0b6a5d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.25;margin:.2em 0 .5em}
+h2{font-size:1.45rem;color:var(--pri2)}h3{font-size:1.1rem}
+.wrap{max-width:1000px;margin:0 auto;padding:16px}
+.hero{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:8px 0 22px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(240,163,10,.55),transparent 70%)}
+.hero h1{font-size:clamp(1.6rem,4.5vw,2.4rem);margin:.5em 0 .2em;position:relative;z-index:1}
+.hero p{margin:0;opacity:.92;max-width:62ch;position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.badge{background:var(--acc);color:#2b1d00;font-weight:700;border-radius:99px;padding:4px 14px;font-size:.85rem}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;position:relative;z-index:1}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:3px 12px;font-size:.82rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.btn{font:inherit;font-weight:600;border:0;border-radius:10px;background:var(--pri);color:#fff;padding:9px 16px;cursor:pointer}
+.btn:hover{background:var(--pri2)}.btn.sec{background:var(--soft);color:var(--pri2)}.btn.ghost{background:rgba(255,255,255,.18);color:#fff}.btn.sm{padding:5px 11px;font-size:.85rem}
+.btn:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tab{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 15px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--pri);color:#fff;border-color:var(--pri)}
+.panel{display:none}.panel.on{display:block;animation:fd .3s}
+@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:8px 0;padding:0 14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;color:var(--pri2)}
+.note{background:var(--soft);border-left:5px solid var(--pri);border-radius:10px;padding:10px 14px;margin:10px 0}
+.warn{background:var(--soft2);border-left-color:var(--acc)}
+.scroll{overflow-x:auto}
+table.tbl{border-collapse:collapse;width:100%;font-size:.93rem}
+.tbl th,.tbl td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--soft);color:var(--pri2)}
+input,textarea,select{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+label{font-weight:600;font-size:.9rem;display:block;margin:8px 0 3px}
+.opt{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer;background:var(--card)}
+.opt:hover{border-color:var(--pri)}.opt.sel{border-color:var(--pri);background:var(--soft)}
+.opt.ok{border-color:var(--ok);background:rgba(46,160,90,.15)}.opt.no{border-color:var(--bad);background:rgba(214,69,69,.13)}
+.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.78rem;font-weight:700;background:var(--soft);color:var(--pri2)}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--acc));width:0;transition:width .5s}
+.muted{color:var(--mut);font-size:.9rem}
+.foot{text-align:center;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line);margin-top:24px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%) translateY(80px);background:var(--h1);color:#fff;padding:9px 18px;border-radius:99px;opacity:0;transition:.3s;z-index:20;font-size:.9rem}
+#toast.on{opacity:1;transform:translateX(-50%)}
+@media print{:root{padding:0}body::before,.noprint,#toast{display:none!important}body{background:#fff;color:#000;font-size:11pt}.hero{background:#fff;color:#000;border-bottom:2px solid #0d8a79}.hero::after{display:none}.chip{border-color:#999;color:#000}.card,details{box-shadow:none;break-inside:avoid}.panel{display:block!important}}
+</style><script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2200)}
+function copyText(t){const done=()=>toast('Tersalin ✓');try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}function fb(){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();done()}}
+function initTabs(){$$('.tabs').forEach(ts=>{if(ts._i)return;ts._i=1;const bs=$$('.tab',ts);const show=id=>{bs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-selected',on);const p=document.getElementById(b.dataset.t);if(p)p.classList.toggle('on',on)})};bs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));if(bs[0])show(bs[0].dataset.t)})}
+document.addEventListener('DOMContentLoaded',()=>{initTabs();const th=store.get('thm',null);if(th)document.documentElement.dataset.theme=th;const b=$('#thm');if(b)b.onclick=()=>{const c=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const n=c==='dark'?'light':'dark';document.documentElement.dataset.theme=n;store.set('thm',n)}});
+addEventListener('beforeprint',()=>$$('details').forEach(d=>d.open=true));
+</script></head><body>
+<header class="hero"><div class="wrap"><div class="top"><span class="badge">Lampiran 2</span>
+<span class="noprint"><button class="btn ghost sm" id="thm">🌓 Tema</button> <button class="btn ghost sm" onclick="print()">🖨️ Cetak / PDF</button></span></div>
+<h1>LKPD Digital: Misi Notulis</h1><p>Lembar kerja berbasis 5 sintaks PBL dengan pratinjau notulen langsung.</p><div class="chips"><span class="chip">Fase F · Kelas XI MPLB</span><span class="chip">Manajemen Perkantoran</span><span class="chip">Notulen Rapat</span></div></div></header>
+<main class="wrap"><style>.tabs.stk{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;padding:8px 0;margin:0}.pv{background:#fffdf6;color:#222;border:1px solid #d8d2bd;border-radius:6px;padding:16px;font:13.5px/1.55 "Times New Roman",serif}.pv h3{text-align:center;margin:0;font-size:1.05rem;color:#222}.pv table{width:100%;border-collapse:collapse}.pv td,.pv th{border:1px solid #999;padding:3px 6px;text-align:left}body.ponly .hero,body.ponly .tabs,body.ponly .panel:not(#p4),body.ponly .npp,body.ponly .foot{display:none!important}</style>
+<section class="card"><h2>🧩 Identitas kelompok</h2><div class="grid"><div><label for="kel">Nama kelompok</label><input id="kel" data-f placeholder="mis. Tim Notulis Sigap"></div><div><label for="agt">Anggota</label><input id="agt" data-f placeholder="Nama 4–5 anggota"></div></div>
+<div class="note"><b>Kasus: Notulis Absen!</b> Senin, 1 Maret 2027, PT Cahaya Nusantara mengadakan rapat koordinasi persiapan <i>Open House Layanan Pelanggan</i>. Nadia, notulis perusahaan, sakit mendadak. Ibu Ratna Dewi (Manajer Umum) meminta tim magang MPLB, yaitu kelompok Anda, membuat notulen yang akurat sebelum pukul 13.00. Rapat pekan lalu bermasalah: notulen tidak memuat keputusan dan penanggung jawab, sehingga brosur terlambat dicetak.</div>
+<p class="muted">Jawaban tersimpan otomatis di perangkat ini. Alur LKPD mengikuti 5 sintaks <b>Problem Based Learning</b>.</p></section>
+
+<section class="card"><div class="tabs stk" id="tb"><button class="tab" data-t="p1">1 Orientasi</button><button class="tab" data-t="p2">2 Organisasi</button><button class="tab" data-t="p3">3 Penyelidikan</button><button class="tab" data-t="p4">4 Hasil &amp; Sajian</button><button class="tab" data-t="p5">5 Evaluasi</button></div>
+
+<div id="p1" class="panel"><h2>Sintaks 1 · Orientasi pada masalah <span class="pill">±8 menit</span></h2>
+<p><b>Tujuan:</b> memahami masalah. <b>Petunjuk:</b> baca kasus dan bahan ajar (Lampiran 1), lalu jawab.</p>
+<label for="a1">Apa masalah utama yang dihadapi perusahaan?</label><textarea id="a1" data-f></textarea>
+<label for="a2">Apa akibatnya jika notulen tidak akurat?</label><textarea id="a2" data-f></textarea>
+<label for="a3">Apa yang perlu kami cari tahu agar bisa menyusun notulen yang baik?</label><textarea id="a3" data-f></textarea></div>
+
+<div id="p2" class="panel"><h2>Sintaks 2 · Mengorganisasikan belajar <span class="pill">±10 menit</span></h2>
+<p>Bagi peran dengan adil, lalu bacalah bahan ajar bagian 3 dan 5 (Lampiran 1).</p>
+<div class="grid"><div><label for="r1">📝 Notulis (mencatat poin)</label><input id="r1" data-f></div><div><label for="r2">⌨️ Pengetik (menyusun draf)</label><input id="r2" data-f></div><div><label for="r3">🔎 Pemeriksa bahasa</label><input id="r3" data-f></div><div><label for="r4">⏱️ Penjaga waktu &amp; mutu</label><input id="r4" data-f></div></div>
+<label for="a4">Pembagian tugas penyelidikan (siapa mencari apa)</label><textarea id="a4" data-f></textarea>
+<label for="a5">Pertanyaan penyelidikan kami (minimal 2)</label><textarea id="a5" data-f placeholder="mis. Bagian apa saja yang wajib ada? Bagaimana membedakan poin penting dari obrolan?"></textarea></div>
+
+<div id="p3" class="panel"><h2>Sintaks 3 · Penyelidikan kelompok <span class="pill">±20 menit</span></h2>
+<p><b>Langkah:</b> (1) ikuti simulasi rapat (Lampiran 3 › Naskah Rapat) sambil mengisi <b>Catatan Cepat</b>; (2) susun draf notulen pada formulir di bawah.</p>
+<h3>📒 Catatan cepat</h3><div class="scroll"><table class="tbl" id="cc"><thead><tr><th>Pembicara</th><th>Inti yang dikatakan</th><th>Penting?</th></tr></thead><tbody></tbody></table></div><button class="btn sec sm" id="addr">+ Tambah baris</button>
+<h3 style="margin-top:16px">✍️ Draf notulen</h3>
+<div class="grid"><div><label for="judul">Judul &amp; nama organisasi</label><input id="judul" data-f placeholder="Notulen Rapat … PT …"></div><div><label for="tgl">Hari/tanggal</label><input id="tgl" data-f></div><div><label for="wkt">Waktu (mulai–selesai)</label><input id="wkt" data-f></div><div><label for="tmp">Tempat</label><input id="tmp" data-f></div><div><label for="pim">Pimpinan rapat &amp; notulis</label><input id="pim" data-f></div><div><label for="hdr">Peserta hadir / tidak hadir</label><input id="hdr" data-f></div></div>
+<label for="agd">Agenda</label><textarea id="agd" data-f style="min-height:60px"></textarea>
+<label for="bhs">Pembahasan (ringkas, objektif, baku)</label><textarea id="bhs" data-f></textarea>
+<label for="kep">Keputusan rapat</label><textarea id="kep" data-f></textarea>
+<label>Tindak lanjut</label><div class="scroll"><table class="tbl"><tr><th>Tugas</th><th>Penanggung jawab</th><th>Tenggat</th></tr>
+<tr><td><input id="t1" data-f></td><td><input id="p_1" data-f></td><td><input id="d1" data-f></td></tr><tr><td><input id="t2" data-f></td><td><input id="p_2" data-f></td><td><input id="d2" data-f></td></tr><tr><td><input id="t3" data-f></td><td><input id="p_3" data-f></td><td><input id="d3" data-f></td></tr></table></div>
+<label for="ttp">Penutup (jam penutupan &amp; rapat berikutnya)</label><input id="ttp" data-f></div>
+
+<div id="p4" class="panel"><h2>Sintaks 4 · Mengembangkan &amp; menyajikan hasil <span class="pill">±15 menit</span></h2>
+<div class="npp"><h3>🕵️ Detektif Notulen: periksa karya Anda</h3><div class="bar"><i id="sc"></i></div><p class="muted" id="sct"></p><div id="dk"></div>
+<label class="opt"><input type="checkbox" class="mk" style="width:auto"> Bahasa baku dan kalimat efektif</label><label class="opt"><input type="checkbox" class="mk" style="width:auto"> Tanpa opini pribadi dan obrolan di luar agenda</label><label class="opt"><input type="checkbox" class="mk" style="width:auto"> Angka, nama, dan tanggal sesuai naskah rapat</label>
+<p><b>Penyajian:</b> salin hasil ke Google Docs/Word, bagikan tautan (siapa pun yang memiliki tautan), lalu lakukan <i>gallery walk</i>.</p>
+<button class="btn" id="cp">📋 Salin notulen</button> <button class="btn sec" id="pt">🖨️ Cetak notulen saja</button></div>
+<h3 style="margin-top:14px">Pratinjau langsung</h3><div class="pv" id="pv"></div></div>
+
+<div id="p5" class="panel"><h2>Sintaks 5 · Menganalisis &amp; mengevaluasi <span class="pill">±10 menit</span></h2>
+<p>Bandingkan dengan <b>notulen acuan</b> (Lampiran 3 › Notulen Acuan) dan umpan balik kelompok lain.</p>
+<label for="e1">Dua kekuatan notulen kami</label><textarea id="e1" data-f style="min-height:60px"></textarea>
+<label for="e2">Dua hal yang harus diperbaiki</label><textarea id="e2" data-f style="min-height:60px"></textarea>
+<label for="e3">Bagian yang kami ubah setelah umpan balik, dan alasannya</label><textarea id="e3" data-f style="min-height:60px"></textarea>
+<label for="e4">Kolom refleksi kelompok: pelajaran paling berharga hari ini</label><textarea id="e4" data-f style="min-height:60px"></textarea>
+<div style="margin-top:12px"><button class="btn sec" id="rs">↺ Kosongkan semua isian</button></div></div></section>
+
+<script>
+const S=Object.assign({rows:[['','','']]},store.get('lkpd',null)||{});
+function sv(){const o={rows:S.rows};$$('[data-f]').forEach(e=>o[e.id]=e.value);$$('.mk').forEach((c,i)=>o['mk'+i]=c.checked);store.set('lkpd',o)}
+function rows(){const b=$('#cc tbody');b.innerHTML=S.rows.map((r,i)=>`<tr>${[0,1,2].map(j=>`<td><input data-r="${i}" data-c="${j}" value="${(r[j]||'').replace(/"/g,'&quot;')}" ${j==2?'placeholder="Y/T" style="min-width:60px"':''}></td>`).join('')}</tr>`).join('');$$('[data-r]',b).forEach(e=>e.oninput=()=>{S.rows[e.dataset.r][e.dataset.c]=e.value;sv()})}
+const V=id=>($('#'+id).value||'').trim();
+function pv(){const tl=[1,2,3].map(i=>[V('t'+i),V('p_'+i),V('d'+i)]).filter(r=>r.join(''));
+$('#pv').innerHTML=`<h3>${V('judul')||'NOTULEN RAPAT'}</h3><hr><table><tr><td width="28%">Hari/tanggal</td><td>${V('tgl')}</td></tr><tr><td>Waktu</td><td>${V('wkt')}</td></tr><tr><td>Tempat</td><td>${V('tmp')}</td></tr><tr><td>Pimpinan &amp; notulis</td><td>${V('pim')}</td></tr><tr><td>Peserta</td><td>${V('hdr')}</td></tr></table><p><b>Agenda:</b> ${V('agd').replace(/\n/g,'<br>')}</p><p><b>Pembahasan:</b><br>${V('bhs').replace(/\n/g,'<br>')}</p><p><b>Keputusan:</b><br>${V('kep').replace(/\n/g,'<br>')}</p>${tl.length?'<table><tr><th>Tugas</th><th>PIC</th><th>Tenggat</th></tr>'+tl.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')+'</table>':''}<p>${V('ttp')}</p><table style="border:0"><tr><td style="border:0;text-align:center">Ketua Rapat<br><br><br>(………)</td><td style="border:0;text-align:center">Notulis<br><br><br>(………)</td></tr></table>`;
+const U=[['Judul & organisasi',V('judul')],['Hari/tanggal',V('tgl')],['Waktu',V('wkt')],['Tempat',V('tmp')],['Pimpinan & peserta',V('pim')&&V('hdr')],['Agenda',V('agd')],['Pembahasan',V('bhs')],['Keputusan',V('kep')],['Tindak lanjut lengkap (tugas+PIC+tenggat)',[1,2,3].every(i=>V('t'+i)&&V('p_'+i)&&V('d'+i))],['Penutup',V('ttp')]];
+$('#dk').innerHTML=U.map(u=>`<span class="pill" style="margin:2px;${u[1]?'':'background:var(--soft2);color:var(--ink)'}">${u[1]?'✔':'✖'} ${u[0]}</span>`).join('');
+const m=$$('.mk').filter(c=>c.checked).length,n=U.filter(u=>u[1]).length+m;$('#sc').style.width=n/13*100+'%';$('#sct').textContent=`Kelengkapan ${n} dari 13 butir${n==13?' · Siap disajikan! 🏆':''}`}
+function plain(){return $('#pv').innerText}
+$('#addr').onclick=()=>{S.rows.push(['','','']);rows();sv()};
+$('#cp').onclick=()=>copyText(plain());
+$('#pt').onclick=()=>{document.body.classList.add('ponly');print();setTimeout(()=>document.body.classList.remove('ponly'),500)};
+$('#rs').onclick=()=>{if(confirm('Hapus semua isian LKPD di perangkat ini?')){store.set('lkpd',null);location.reload()}};
+rows();$$('[data-f]').forEach(e=>{if(S[e.id]!=null)e.value=S[e.id];e.addEventListener('input',()=>{sv();pv()})});$$('.mk').forEach((c,i)=>{c.checked=!!S['mk'+i];c.onchange=()=>{sv();pv()}});pv();
+</script>
+</main>
+<footer class="wrap foot">RPP Pembelajaran Mendalam · SMK Negeri 1 Yogyakarta · Disusun oleh Nazila Hasna (NIM 24080330006)</footer>
+<div id="toast" role="status"></div></body></html>
